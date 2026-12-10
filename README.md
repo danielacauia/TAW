@@ -1,0 +1,1 @@
+Astazi fac ultimul laborator la management
